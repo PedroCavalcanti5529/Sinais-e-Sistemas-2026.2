@@ -1,8 +1,8 @@
 # Análise de Vibração de Hélices de Drone (DronePropB) — CIN0020
 
-Repositório do projeto da disciplina **CIN0020 — Sinais e Sistemas (2026.2)** do Centro de Informática (CIn/UFPE). O projeto aplica técnicas de processamento de sinais nos domínios do tempo e da frequência sobre dados reais de aceleração do dataset **DronePropB** para caracterizar e diferenciar hélices saudáveis e defeituosas.
+Repositório do projeto da disciplina **CIN0020 — Sinais e Sistemas para Computação (2026.2)** do Centro de Informática (CIn/UFPE). O projeto aplica técnicas de processamento de sinais nos domínios do tempo e da frequência sobre dados reais de aceleração do dataset **DronePropB** para caracterizar e diferenciar hélices saudáveis e defeituosas.
 
-> **Status atual:** 1ª Entrega concluída (Seções 3.1, 3.2, 3.3, 3.4 e 3.6 em notebook único e linear). A etapa de classificação por *Machine Learning* (Seção 3.5) será incorporada na 2ª Entrega.
+> **Status atual:** 1ª e 2ª Entrega concluídas (Seções 3.1, 3.2, 3.3, 3.4, 3.5 e 3.6). A etapa de classificação por *Machine Learning* (Seção 3.5) será incorporada na 2ª Entrega.
 
 ---
 
@@ -10,9 +10,9 @@ Repositório do projeto da disciplina **CIN0020 — Sinais e Sistemas (2026.2)**
 
 ```text
 .
-├── projeto_simplificado.ipynb   # Notebook único e linear (Seções 3.1 a 3.4 e 3.6)
-├── requirements.txt             # Dependências Python do projeto
-└── README.md                    # Instruções de uso e documentação
+├── Entrega_1.ipynb       # Notebook com as seções 3.1, 3.2, 3.3, 3.4 e 3.6
+├── Entrega_2.ipynb       # Notebook com a seção 3.5
+└── README.md             # Instruções de uso e documentação
 ```
 
 ---
@@ -42,8 +42,8 @@ Recorte adotado no notebook:
 
 ### Opção 1: Google Colab (recomendado)
 
-1. Faça o download do dataset **DronePropB** no Mendeley Data e envie os arquivos `.mat` para uma pasta no seu Google Drive (por exemplo, `MyDrive/DronePropB`).
-2. Abra o arquivo `projeto_simplificado.ipynb` no Google Colab.
+1. Faça o download do dataset [DronePropB](https://data.mendeley.com/datasets/xkvfjmm8zg/1) no Mendeley Data e envie os arquivos `.mat` para uma pasta no seu Google Drive (por exemplo, `MyDrive/DronePropB/dataset`).
+2. Abra os arquivos `Entrega_1.ipynb` e `Entrega_2.ipynb` no Google Colab.
 3. Na **Célula 0 (Configuração)**, descomente as linhas de montagem do Google Drive e aponte `DATA_DIR` para a pasta dos `.mat`:
    ```python
    from google.colab import drive
@@ -56,15 +56,16 @@ Recorte adotado no notebook:
 
 1. Clone o repositório e acesse a pasta do projeto:
    ```bash
-   git clone <url-do-repositorio>
-   cd sinais-e-sistemas-2026.2
+   git clone https://github.com/PedroCavalcanti5529/Sinais-e-Sistemas-2026.2.git
+   cd Sinais-e-Sistemas-2026.2
    ```
 2. Crie e ative um ambiente virtual:
    ```bash
-   python -m venv .venv
    # Linux/macOS:
+   python -m venv .venv
    source .venv/bin/activate
    # Windows:
+   python -m venv .venv
    .venv\Scripts\activate
    ```
 3. Instale as dependências:
